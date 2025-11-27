@@ -1,0 +1,6 @@
+@BloggingPlatform.Api_HostAddress = http://localhost:5038
+
+GET {{BloggingPlatform.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

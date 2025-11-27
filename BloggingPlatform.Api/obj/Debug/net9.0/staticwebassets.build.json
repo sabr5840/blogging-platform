@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "XFbjnbHDzQXumc5T6DNqGwfWt4MCqPDtY3nYZN0I57k=",
+  "Source": "BloggingPlatform.Api",
+  "BasePath": "_content/BloggingPlatform.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
